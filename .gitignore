@@ -1,0 +1,25 @@
+# Dependencies
+**/node_modules/
+
+# Environment & secrets
+**/.env
+**/.env.*
+
+# Logs & uploads
+**/*.log
+riverBackend/uploads/
+
+# Flutter / Dart
+**/.dart_tool/
+**/.pub-cache/
+**/.pub/
+**/build/
+**/.flutter-plugins-dependencies
+
+# IDE
+**/.idea/
+**/*.iml
+
+# OS
+.DS_Store
+Thumbs.db
